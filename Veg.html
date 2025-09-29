@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forklytic</title>
+
+    <!-- BootStrap Linking -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <!-- BootStrap JS Linking -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <!-- Font Awesome CDNJS LINKING -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Bootstrap Icons Linking-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- Font Family Poppins  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+    <!-- Css Linking -->
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="item.css">
+
+</head>
+<body class="text-bg-dark">
+    <!-- Navigation Bar Or Header  -->   
+    <nav class="navbar navbar-expand-lg bg-light py-3">
+        <div class="container-fluid">
+
+            <!-- Toggle Bar Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Company Name -->
+            <a class="text-decoration-none brand-name ms-2" href="#">🍴Fork<span>lytic</span></a>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse justify-content-center " id="navbarNav">
+                <ul class="navbar-nav">
+
+                    <!-- Home  -->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="Home.html">🏠Home</a>
+                    </li>
+
+                    <!-- Veg Items -->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="Veg.html">🥗Veg</a>
+                    </li>
+
+                    <!-- Non Veg Items -->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="Non-Veg.html">🍖Non Veg</a>
+                    </li>
+
+                    <!-- Drinks Items -->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="Drinks.html">🍹Drinks</a>
+                    </li>
+
+                    <!-- Snacks items -->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="Snacks.html">🍿Snacks</a>
+                    </li>
+                    
+                    <!-- Cart Items-->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="#">🛒Cart</a>
+                    </li>
+
+                    <!-- Order Items -->
+                    <li class="nav-item me-3">
+                        <a class="nav-link nav-link1" href="#"> 🧾Order</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Login Icons -->
+            <div class="d-flex align-items-center">
+                <div class="user-dropdown me-3">
+                    <select>
+                        <option disabled selected>👤 Login</option>
+                        <option value="login">Sign In</option>
+                        <option value="Register">Register</option>
+                    </select>
+                </div>
+            </div>    
+        </div>
+    </nav>
+
+    <!-- Veg Items Header--> 
+
+    <section class="text-center ">
+    <div class="container my-3 pb-5">
+        <h3 class="fs-1 text-center text-warning py-3 mb-4 fw-bold">Veg Items</h3>
+        
+        <!-- Row Number 1 -->
+            <div class="row justify-content-center g-4 pb-4">
+                <!-- Card 1 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/Aloo-Gobi.jpg" class="card-img-top img-fluid rounded-top-4" alt="Aloo Gobi">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Aloo Gobi
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹120</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">A flavorful North Indian dish made with potatoes, cauliflower, and spices.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.5 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/veg-biryani.jpg" class="card-img-top img-fluid rounded-top-4" alt="Veg Briyani">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Veg Briyani
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹150</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">Aromatic basmati rice cooked with mixed vegetables and traditional spices.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.9 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/Channa-Masala.avif" class="card-img-top img-fluid rounded-top-4" alt="Channa-Masala">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Channa Masala
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹200</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">Delicious chickpea curry infused with rich, bold Indian spices.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.3 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/paneer-butter-masala.avif" class="card-img-top img-fluid rounded-top-4" alt="paneer-butter-masala">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Paneer Butter Massala
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹120</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">A flavorful North Indian dish made with potatoes, cauliflower, and spices.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.9 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Row Number 2 -->
+            <div class="row justify-content-center g-4">
+                <!-- Card 1 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/Palak Paneer.jpg" class="card-img-top img-fluid rounded-top-4" alt="Palak Paneer">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Palak Paneer
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹180</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">Creamy spinach curry with soft paneer and fragrant Indian spices.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.6 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="items/Burger-crispy.jpg" class="card-img-top img-fluid rounded-top-4" alt="Burger">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Burger
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹90</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">Juicy crispy burger loaded with flavor, crunch, and fresh toppings.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.8 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/Vegetable-Samosa.avif" class="card-img-top img-fluid rounded-top-4" alt="Samsosa">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Samsosa
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹50</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">Crispy golden samosa bursting with spicy potatoes and rich flavors.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.4 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3">
+
+                    <!-- Image of the Item -->
+                    <div class="card item-card h-100">
+
+                        <!-- Image -->
+                        <img src="Veg images/Mixed-veg-Curry.jpg" class="card-img-top img-fluid rounded-top-4" alt="Mixed-Veg-Curry">
+
+                        <!-- Name & Price of the Product -->
+                        <div class="card-body">
+                            <h5 class="card-title d-flex justify-content-between align-items-center">
+                                Mixed Veg Curry
+
+                                <!-- Price of the Product -->
+                                <span class="badge bg-success">₹160</span>
+                            </h5>
+
+                            <!-- About the Product -->
+                            <p class="card-text text-muted small">Vibrant mixed vegetables cooked in a creamy, aromatic spiced curry.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+
+                                <!-- Reviews And Buy Now -->
+                                <div class="rating">
+                                    <span class="badge bg-success rounded-pill">4.9 ★</span>
+                                </div>
+                                <button class="btn btn-outline-danger btn-sm rounded-pill">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section For Pagination -->
+    <section>
+        <nav>
+            <ul class="pagination justify-content-center btn-outline-dark">
+                <li class="page-item disabled"><a class="page-link" href="#"><button class="btn btn-outline-dark">Previous</button></a></li>
+                <li class="page-item"><a class="page-link" href="#"><button class="btn btn-outline-dark">1</button></a></li>
+                <li class="page-item"><a class="page-link" href="#"><button class="btn btn-outline-dark">2</button></a></li>
+                <li class="page-item"><a class="page-link" href="#"><button class="btn btn-outline-dark">3</button></a></li>
+                <li class="page-item"><a class="page-link" href="#"><button class="btn btn-outline-dark">Next</button></a></li>
+                </li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Footer Part -->
+    <footer class="mt-5">
+        <div class="container-fluid bg-black text-white">  
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <div class="column-contents mt-4">
+                        <h1 class="brand-name text-center">Fort<span class="text-white">Lytic</span></h1>
+                        <div class="card-body text-start">
+                            <p>Forklytic is a data-driven platform designed to empower food businesses with actionable insights. By combining advanced analytics with real-time operational data, Forklytic helps restaurants, cloud kitchens, and food service brands optimize menu performance, understand customer behavior, and make informed decisions that drive growth.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="column-contents mt-4">
+                        <h2 class="text-start text-warning">Our Menu</h2>
+                        <div class="card-body text-start mb-5">
+                            <a class="nav-link " href="Veg.html"> 🥗Veg</a>
+                           <a class="nav-link " href="Non-Veg.html"> 🍖Non Veg</a>
+                           <a class="nav-link " href="Drinks.html"> 🍹Drinks</a>
+                           <a class="nav-link " href="Snacks.html"> 🍿Snacks</a>  
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3">
+                    <div class="column-contents mt-4">
+                        <h2 class="text-start text-warning text-decoration-underline">Useful Links</h2>
+                        <div class="card-body text-start">
+                           <a class="nav-link " href="#Fork-Frame"> &rarr; Fork Frame</a>
+                           <a class="nav-link " href="#Special"> &rarr; Today Special</a>
+                           <a class="nav-link " href="#about-veg"> &rarr; About Veg</a>
+                           <a class="nav-link " href="#about-nonveg"> &rarr; About Non-Veg</a>
+                           <a class="nav-link " href="#about-drinks"> &rarr; About Drinks</a>
+                           <a class="nav-link " href="#about-snacks"> &rarr; About Snacks</a>
+                           <a class="nav-link" href="#our-dishes">&rarr; Our Dishes</a>  
+                           <a class="nav-link" href="#about-services">&rarr; Our Services</a>      
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="column-contents mt-4">
+                        <h2 class="text-start text-warning">Connect with me </h2>
+                        <div class="social-icons mt-2 text-start">
+                            <a href="https://x.com/RajnishRohit4?t=420tgSUao9dCt1uKxnmoHg&s=08" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/rajnish.rohitt/?next=%2F" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/rajnish-rohit-77457b286/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.facebook.com/share/1GkbSp6kZN/" target="_blank"><i class="fab fa-facebook-square"></i></a>
+                        </div>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

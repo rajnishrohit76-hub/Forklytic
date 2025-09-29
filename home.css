@@ -1,0 +1,149 @@
+/* Brand Name Forklytic */
+.brand-name {
+    font-family: poppins;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff6b35;
+
+    transition: text-shadow 0.15s, transform 0.15s;
+}
+.brand-name span {
+    color: #1e293b;
+}
+.brand-name:hover{
+    text-shadow: 0 0 5px lightgreen;
+    transform: scale(1.05);
+}
+
+/* Navigation Link Or MENU BAR LINK -> home, veg, nonveg, snacks, drinks */
+.nav-link1{
+    font-family: poppins;
+    color: black;
+    font-weight: 600;
+
+    transition: background-color 0.15s, border-bottom-left-radius 0.15s, border-top-right-radius 0.15s;
+}
+.nav-link1:hover{
+    background-color: gold;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+
+/* -------------------------------------------------------------------------- */
+/* Carousel Images  */
+.carousel-background{
+    background: url(items/cooking-food.jpg);
+}
+
+/* Carousel Container Settings */
+.carousel-picture{
+    margin: 10px auto;
+    width: 60%;
+    height: 40%;
+    border: 4px solid gold;
+    border-radius: 15px;
+    box-shadow: 0 0 20px gold;
+    overflow: hidden;
+}
+
+/* Carousel videos Settings */
+.carousel-picture video{
+    object-fit: cover;
+    max-width: 100%;
+    height: 100%;
+}
+
+/* Carousel Images Settings */
+.carousel-picture img{
+    object-fit: fill;
+    width: 100%;
+    height: 505px;
+}
+
+/* ----------------------------------------------------------- */
+
+/* Today Spoecial */
+.spcial-desc{
+    font-size: 10px;
+    overflow: hidden;
+    height: 40px;
+}
+.photo-fix{
+    width: 100%;
+    height: 200px;
+}
+
+/* ---------------------------------------------------------------------------- */
+
+/* Best seller SECTION  */
+.best-seller-section {
+    /* background-color: #fff7f2; */
+    padding: 60px 20px;
+}
+
+.best-sell-img{
+    max-width: 100%;
+    height: 200px;
+}
+.card-heading {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+.price {
+    font-size: 12px;
+    font-weight: bold;
+}
+.stars {
+    color: #ffa500;
+}
+.buy-btn {
+    background-color: #ff4d4d;
+    color: white;
+}
+.buy-btn:hover {
+    background-color: green;
+    color: black;
+}
+
+/* ------------------------------------------------------------------ */
+/* MARQUEE IMAGE */
+    /* background image */
+.our-dishes{
+    background: url(items/cooking-food.jpg);
+}
+
+.marquee-photos{
+    padding: 20px;
+}
+
+.marquee-photos img{
+    margin-left: 30px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid gold;
+    object-fit: cover;
+}
+
+/* ---------------------------------------------------------------------- */
+/* footer */
+
+.social-icons a {
+    color: #f7c948;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.bcorp img {
+    max-width: 50px;
+}
+
+@media (max-width: 768px){
+    .footer .footer-left {
+    border-radius: 0;
+    padding: 20px;
+    text-align: center;
+    }
+}
+    
